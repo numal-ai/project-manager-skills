@@ -110,7 +110,7 @@ Communication comes first on almost every list, followed by risk management, pla
 
 From [a 32-minute weekly sync transcript](demo/weekly-sync-transcript.md), `meeting-minutes` writes [these minutes](demo/after/meetings/2026-11-17-weekly-sync.md) and starts the [decision log](demo/after/DECISIONS.md) and the [action list](demo/after/ACTIONS.md):
 
-> **D-001 Accepted:** Launch the new onboarding to 10% of new sign-ups on 2026-12-01 and to everyone on 2026-12-15. Decided by Maya, Leo, Priya. Why: avoid both waves of support tickets in pricing week. Revisit 2026-12-08, before going to 100%.
+> **D-001 Accepted:** Launch the new onboarding to 10% of new sign-ups on 2026-12-01 and to everyone on 2026-12-15. Decided by Nora, Leo, Priya. Why: avoid both waves of support tickets in pricing week. Revisit 2026-12-08, before going to 100%.
 >
 > **D-002 Not accepted:** Move the whole launch to January. Why not: sales already promised December to two accounts.
 >

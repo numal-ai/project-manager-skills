@@ -2,7 +2,7 @@
 
 **The setup.** By Friday the folder holds the week's record: Tuesday's [minutes](../../meeting-minutes/examples/weekly-sync.md), the [RAID log](../../raid-log/examples/start-from-minutes.md), the [decision log](../../decision-log/examples/log-and-ask.md) and the [updated action list](../../action-items/examples/friday-update.md). The PM's [notes for the week](../../../demo/updates-2026-11-20.md) are newer than the RAID log.
 
-**Friday 20 Nov. Maya:** Write my Friday status update on the onboarding launch for stakeholders: Elena Brooks (VP Product) and Marco Diaz (Sales lead).
+**Friday 20 Nov. Nora:** Write my Friday status update on the onboarding launch for stakeholders: Elena Brooks (VP Product) and Marco Diaz (Sales lead).
 
 ---
 
@@ -28,7 +28,7 @@ Nothing needed this week.
 ## Watch list
 | | Item | Owner | Due | Note |
 |---|---|---|---|---|
-| Tight | New price IDs from billing (DP-001) | Maya | 2026-11-27 | Billing (Ana) plans them for 26 Nov: one day of margin |
+| Tight | New price IDs from billing (DP-001) | Nora | 2026-11-27 | Billing (Ana) plans them for 26 Nov: one day of margin |
 | Blocked | Vendor quote approval (A-003) | Sam | 2026-11-25 | In legal since 3 Nov; review set for 24 Nov (I-001) |
 | No owner | Help center articles for the new onboarding (A-006) | nobody yet | 2026-11-24 (unconfirmed) | Nobody owns updating them (R-002) |
 

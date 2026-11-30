@@ -73,7 +73,7 @@ Write for those two jobs: short, specific, and every line traceable to a person.
 ```markdown
 # <Meeting name> - <YYYY-MM-DD>
 
-**Attendees:** Maya Okafor, Leo Park, Priya Shah · **Absent:** Sam Lee · **Source:** <file name or "notes">
+**Attendees:** Nora Larsen, Leo Park, Priya Shah · **Absent:** Sam Lee · **Source:** <file name or "notes">
 
 ## Summary
 <Two or three sentences: what is different now because this meeting happened.>
@@ -158,13 +158,13 @@ Status is one of `Open`, `Blocked`, `Done` or `Dropped`.
 Transcript excerpt:
 
 > **Leo:** If we ship to everyone on the 1st and pricing changes the same week, support gets buried.
-> **Maya:** Then 10% of new sign-ups first, everyone on the 15th. Leo, Priya, OK? Ok, done.
+> **Nora:** Then 10% of new sign-ups first, everyone on the 15th. Leo, Priya, OK? Ok, done.
 > **Priya:** I'll write the note for support by Thursday.
-> **Leo:** Could we push it all to January? **Maya:** No, sales promised December.
+> **Leo:** Could we push it all to January? **Nora:** No, sales promised December.
 
 Minutes lines (meeting on Tuesday 2026-11-17):
 
-- **D-014 Accepted:** Launch the new onboarding to 10% of new sign-ups on 2026-12-01, and to everyone on 2026-12-15. Decided by Maya, Leo, Priya. Why: avoid overloading support in the week pricing changes.
+- **D-014 Accepted:** Launch the new onboarding to 10% of new sign-ups on 2026-12-01, and to everyone on 2026-12-15. Decided by Nora, Leo, Priya. Why: avoid overloading support in the week pricing changes.
 - **D-015 Not accepted:** Move the launch to January. Why not: sales already promised December.
 - `| A-031 | Write the rollout note for support | Priya | 2026-11-19 |` (Thursday)
 

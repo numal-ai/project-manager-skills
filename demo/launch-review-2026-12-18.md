@@ -1,6 +1,6 @@
-# Launch review: new onboarding - Friday 2026-12-18 (Maya's notes, 40 min)
+# Launch review: new onboarding - Friday 2026-12-18 (Nora's notes, 40 min)
 
-Attendees: Maya, Leo, Priya, Sam, Elena (last 15 min)
+Attendees: Nora, Leo, Priya, Sam, Elena (last 15 min)
 
 - 10% of new sign-ups got the new onboarding on 2026-12-01. Northfield Dental and Juniper Studio were switched on by hand the same day.
 - Support tickets in the first week were up 12% on a normal week. No extra shift needed. (Priya)

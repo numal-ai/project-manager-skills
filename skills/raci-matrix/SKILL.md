@@ -19,7 +19,7 @@ The matrix lives in `TEAM.md` under `## RACI`. If `TEAM.md` doesn't exist, creat
 ```markdown
 ## RACI
 
-| Work | Maya Okafor | Leo Park | Priya Shah | Elena Brooks | Source |
+| Work | Nora Larsen | Leo Park | Priya Shah | Elena Brooks | Source |
 |---|---|---|---|---|---|
 | Rollout dates and steps | R | C | C | A | meetings/2026-10-05-kickoff.md |
 | Support macros and rollout note | I | — | A, R | — | meetings/2026-11-17-weekly-sync.md |

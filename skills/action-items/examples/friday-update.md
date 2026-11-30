@@ -2,7 +2,7 @@
 
 **The setup.** Tuesday's weekly sync left six items in the [action list](../../../demo/after/ACTIONS.md). By Friday, the PM has [notes on what changed](../../../demo/updates-2026-11-20.md). No tracker or chat is connected.
 
-**Friday 20 Nov. Maya:** Update the action list from my notes, tell me what's overdue, and draft the follow-ups.
+**Friday 20 Nov. Nora:** Update the action list from my notes, tell me what's overdue, and draft the follow-ups.
 
 ---
 
@@ -51,11 +51,11 @@ Not for this list: billing's 26 Nov date (one day before the 27 Nov need) and QA
 
 | ID | Action | Owner | Due | Status | Source | Tracker |
 |---|---|---|---|---|---|---|
-| A-001 | Write the rollout note for support (done 2026-11-19, Maya's notes) | Priya | 2026-11-19 | Done | meetings/2026-11-17-weekly-sync.md | — |
-| A-002 | Ask the legal lead for a review date on the vendor quote (done 2026-11-17, Maya's notes: review set for 2026-11-24) | Maya | 2026-11-17 | Done | meetings/2026-11-17-weekly-sync.md | — |
-| A-003 | Get the vendor quote approved by legal (blocked on legal: review set for 2026-11-24, Maya's notes) | Sam | 2026-11-25 | Blocked | meetings/2026-11-17-weekly-sync.md | — |
-| A-004 | Confirm with finance whether new prices show at launch or after (done 2026-11-19, answer in D-003) | Maya | 2026-11-24 | Done | meetings/2026-11-17-weekly-sync.md | — |
-| A-005 | Talk to Ana about the billing price IDs (done 2026-11-20, Maya's notes: IDs planned for 2026-11-26) | Maya | 2026-11-24 (check) | Done | meetings/2026-11-17-weekly-sync.md | — |
+| A-001 | Write the rollout note for support (done 2026-11-19, Nora's notes) | Priya | 2026-11-19 | Done | meetings/2026-11-17-weekly-sync.md | — |
+| A-002 | Ask the legal lead for a review date on the vendor quote (done 2026-11-17, Nora's notes: review set for 2026-11-24) | Nora | 2026-11-17 | Done | meetings/2026-11-17-weekly-sync.md | — |
+| A-003 | Get the vendor quote approved by legal (blocked on legal: review set for 2026-11-24, Nora's notes) | Sam | 2026-11-25 | Blocked | meetings/2026-11-17-weekly-sync.md | — |
+| A-004 | Confirm with finance whether new prices show at launch or after (done 2026-11-19, answer in D-003) | Nora | 2026-11-24 | Done | meetings/2026-11-17-weekly-sync.md | — |
+| A-005 | Talk to Ana about the billing price IDs (done 2026-11-20, Nora's notes: IDs planned for 2026-11-26) | Nora | 2026-11-24 (check) | Done | meetings/2026-11-17-weekly-sync.md | — |
 | A-006 | Find an owner for the help center articles on the new onboarding | ? | 2026-11-24 (check) | Open | meetings/2026-11-17-weekly-sync.md | — |
 ```
 

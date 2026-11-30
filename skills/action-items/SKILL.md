@@ -34,7 +34,7 @@ The list lives in `ACTIONS.md` in the working folder.
 - **Action:** starts with a verb and names a result someone can check. «Send the rollout note to support», not «rollout note».
 - **Owner:** one person. «Team» or «we» means nobody. If two people own an item, split it in two.
 - **Due:** a date. «Soon» or «ASAP» isn't one: ask, or use the date of the next meeting and mark it `(check)`.
-- **Status:** `Open`, `Blocked` (say on what, in the Action cell), `Done` or `Dropped`. When news changes the status, add when and where to the Action cell: «(done 2026-11-19, Maya's notes)». Never delete a row: dropped items tell you how much the team over-commits.
+- **Status:** `Open`, `Blocked` (say on what, in the Action cell), `Done` or `Dropped`. When news changes the status, add when and where to the Action cell: «(done 2026-11-19, Nora's notes)». Never delete a row: dropped items tell you how much the team over-commits.
 - **Source:** where the item came from. **Tracker:** the ticket key once there is one.
 
 ## What the user may ask for

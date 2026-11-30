@@ -29,7 +29,7 @@ your-team-folder/
 - **IDs are stable.** `D-001` for decisions, `A-001` for action items, `R-` / `AS-` / `I-` / `DP-` for RAID, `CR-001` for change requests, `L-001` for lessons. New rows take the next free number.
 - **Dates are ISO** (`2026-11-17`). Relative dates such as «by Friday» are turned into dates, counted from the meeting date. A date nobody has given yet («next sprint») stays in the text, and the date cell says `(check)`.
 - **No owner is written `?`.** An item nobody has taken keeps `?` in its Owner cell until someone does, in every file.
-- **Source is where to look it up:** a path in the folder, a link, or, for material outside the folder, a short name and date («Maya's notes, 2026-11-20»).
+- **Source is where to look it up:** a path in the folder, a link, or, for material outside the folder, a short name and date («Nora's notes, 2026-11-20»).
 - **Other people are never contacted silently.** Creating tracker tickets, sending recaps or posting to chat happens only after you say yes to a list of exactly what will be sent.
 - **One yes per batch.** A run gathers everything that needs your yes into one list with one question at the top. Most runs ask for none or one. A row shows its own state, so nothing needs a separate confirmation to be read.
 - **The plan itself is yours.** Dates, budget, scope and who is on the team change only when a person with the right to decide says so. A skill prepares the change (`change-control` writes the request and its impact) and records the decision in DECISIONS.md.
@@ -45,8 +45,8 @@ your-team-folder/
 
 | ID | Date | Decision | Status | Decided by | Why | Revisit | Source |
 |---|---|---|---|---|---|---|---|
-| D-001 | 2026-11-17 | Launch the new onboarding to 10% of sign-ups first | Accepted | Maya, Leo | Limits risk before the pricing change | 2026-12-01 | meetings/2026-11-17-weekly-sync.md |
-| D-002 | 2026-11-17 | Move the launch to January | Not accepted | Maya | Sales already promised December | — | meetings/2026-11-17-weekly-sync.md |
+| D-001 | 2026-11-17 | Launch the new onboarding to 10% of sign-ups first | Accepted | Nora, Leo | Limits risk before the pricing change | 2026-12-01 | meetings/2026-11-17-weekly-sync.md |
+| D-002 | 2026-11-17 | Move the launch to January | Not accepted | Nora | Sales already promised December | — | meetings/2026-11-17-weekly-sync.md |
 ```
 
 Status is one of `Accepted`, `Not accepted` (a proposal that was declined or set aside), or `Replaced by D-0xx`.
@@ -101,7 +101,7 @@ New customers send their first invoice within a week of signing up.
 | Rollout to 10% of new sign-ups | 2026-12-01 | Planned | D-001 |
 
 ## Who decides
-Sponsor: Elena Brooks. Approves changes to scope, dates and budget: Elena Brooks. Runs the project: Maya Okafor.
+Sponsor: Elena Brooks. Approves changes to scope, dates and budget: Elena Brooks. Runs the project: Nora Larsen.
 
 ## Budget frame
 Not named at kickoff (check).
@@ -169,8 +169,8 @@ Who is who, so owners get matched correctly, and who reports to whom:
 ## People
 | Name | Role | Team | Reports to | Also called |
 |---|---|---|---|---|
-| Maya Okafor | Project manager, activation team lead | Activation | Elena Brooks | — |
-| Sam Lee | Engineer | Activation | Maya Okafor | Sam |
+| Nora Larsen | Project manager, activation team lead | Activation | Elena Brooks | — |
+| Sam Lee | Engineer | Activation | Nora Larsen | Sam |
 ```
 
 Recurring meetings, the team charter, the RACI and the stakeholder map are sections of the same file. Each skill keeps its own section:
@@ -189,8 +189,8 @@ We get new customers from sign-up to their first invoice.
 
 ### How we decide
 - Small calls: whoever does the work.
-- Anything that moves a date or the scope: Maya, who takes it to Elena (PROJECT.md).
-- Still stuck after the sync: Maya and Leo decide, and everyone goes with it.
+- Anything that moves a date or the scope: Nora, who takes it to Elena (PROJECT.md).
+- Still stuck after the sync: Nora and Leo decide, and everyone goes with it.
 
 ### Working agreements
 | Agreement | Since | Decision | Review |
@@ -215,7 +215,7 @@ The `team-charter` skill keeps this section. Every working agreement is also a r
 ```markdown
 ## RACI
 
-| Work | Maya Okafor | Leo Park | Priya Shah | Elena Brooks | Source |
+| Work | Nora Larsen | Leo Park | Priya Shah | Elena Brooks | Source |
 |---|---|---|---|---|---|
 | Rollout dates and steps | R | C | C | A | meetings/2026-10-05-kickoff.md |
 | Support macros | I | — | A, R | — | meetings/2026-11-17-weekly-sync.md |

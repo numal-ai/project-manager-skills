@@ -2,7 +2,7 @@
 
 **The setup.** Sam Lee, an engineer on the onboarding launch, has waited 15 days for legal to review a vendor quote. The folder holds the [action list](../../../demo/after/ACTIONS.md), the [decision log](../../../demo/after/DECISIONS.md) and [today's standup summary](../../standup/examples/launch-week-standup.md). There are no earlier 1:1 notes with Sam.
 
-**Wednesday 18 Nov, late afternoon. Maya:** Prep my 1:1 with Sam tomorrow (Thu 19 Nov, 30 min). Sam sounded frustrated about legal in the standup. Last month he asked about working on billing integrations next quarter.
+**Wednesday 18 Nov, late afternoon. Nora:** Prep my 1:1 with Sam tomorrow (Thu 19 Nov, 30 min). Sam sounded frustrated about legal in the standup. Last month he asked about working on billing integrations next quarter.
 
 ---
 
@@ -33,7 +33,7 @@ Saved to `one-on-ones/sam-lee.md`: billing integrations as a standing topic, and
 **The file it started:** `one-on-ones/sam-lee.md`
 
 ```markdown
-# 1:1 - Sam Lee (Engineer) · with Maya Okafor
+# 1:1 - Sam Lee (Engineer) · with Nora Larsen
 
 ## Standing topics
 - Growth: asked about working on billing integrations next quarter (since 2026-10)
@@ -49,7 +49,7 @@ Saved to `one-on-ones/sam-lee.md`: billing integrations as a standing topic, and
 **What to notice**
 
 - The delay is legal's, and the prep doesn't treat it as Sam's fault. The topic is what he needs, not a status check.
-- Maya's impression («sounded frustrated») shaped the agenda but stayed out of the file. 1:1 notes may be read later in a context nobody planned for.
+- Nora's impression («sounded frustrated») shaped the agenda but stayed out of the file. 1:1 notes may be read later in a context nobody planned for.
 - The prep points out that every topic so far is the manager's, and drafts the message asking Sam for his. It sends nothing.
 
 Next in the demo project: [Friday, logging a decision from notes](../../decision-log/examples/log-and-ask.md).

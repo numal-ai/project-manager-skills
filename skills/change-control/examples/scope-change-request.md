@@ -4,7 +4,7 @@
 
 ## 1. Write the change request
 
-**Friday 20 Nov, morning. Maya:** Marco sent this last night. Write a change request.
+**Friday 20 Nov, morning. Nora:** Marco sent this last night. Write a change request.
 
 ---
 
@@ -31,7 +31,7 @@ The 24 Nov sync agenda is not the place for them: Elena isn't in that meeting.
 
 ## 2. Record the decision
 
-**Maya:** Elena looked at it this afternoon. The two accounts get switched on by hand on December 1. Bulk import moves to January. Record it.
+**Nora:** Elena looked at it this afternoon. The two accounts get switched on by hand on December 1. Bulk import moves to January. Record it.
 
 ---
 
@@ -59,7 +59,7 @@ No tracker is connected, so nothing changes there.
 
 Make these 6 updates?
 
-**Maya:** Yes.
+**Nora:** Yes.
 
 Done. Who should hear about it:
 - **Leo:** A-010 is new work before 1 Dec, and only he can say how to switch on accounts that don't exist yet.

@@ -4,12 +4,12 @@
 
 ## 1. Before the retro
 
-**Monday 16 Nov, 09:00. Maya:** Plan our sprint retro for today at 14:00, 45 min. Here are the notes.
+**Monday 16 Nov, 09:00. Nora:** Plan our sprint retro for today at 14:00, 45 min. Here are the notes.
 
 ---
 
 **Retro plan: sprint 2026-11-02 to 2026-11-13**
-Mon 16 Nov, 14:00-14:45 · Maya, Leo, Priya, Sam · Start / Stop / Continue
+Mon 16 Nov, 14:00-14:45 · Nora, Leo, Priya, Sam · Start / Stop / Continue
 
 **Format: Start / Stop / Continue.** It's a routine sprint retro with 45 minutes, and this format gets to actions fastest. Nothing in the notes says morale is off, so there's no need for Mad / Sad / Glad.
 
@@ -54,7 +54,7 @@ Saved the plan to `retros/2026-11-16-onboarding-sprint.md`. After the retro, tel
 
 ## 2. After the retro
 
-**Monday 16 Nov, 15:00. Maya:** Here's what came out of the retro. The top-voted theme was "we hear about other teams' dates and answers too late" (pricing date, legal, the pricing-page answer). Agreed: Maya adds a standing "dates and answers we need from other teams" item to the weekly sync, starting 2026-11-17. Sam finds a named contact in legal for vendor reviews by 2026-11-20. Leo moves SSO test cases to the first week of each sprint, starting with the next sprint. Keep doing pair reviews on risky flows. Write it up.
+**Monday 16 Nov, 15:00. Nora:** Here's what came out of the retro. The top-voted theme was "we hear about other teams' dates and answers too late" (pricing date, legal, the pricing-page answer). Agreed: Nora adds a standing "dates and answers we need from other teams" item to the weekly sync, starting 2026-11-17. Sam finds a named contact in legal for vendor reviews by 2026-11-20. Leo moves SSO test cases to the first week of each sprint, starting with the next sprint. Keep doing pair reviews on risky flows. Write it up.
 
 ---
 
@@ -64,7 +64,7 @@ Written up in `retros/2026-11-16-onboarding-sprint.md`, plus `ACTIONS.md` (A-001
 
 | ID | Action | Owner | Due | Check |
 |---|---|---|---|---|
-| A-001 | Standing "dates and answers we need from other teams" item in the weekly sync | Maya | 2026-11-17 | On every weekly sync agenda from 2026-11-17; by the next retro, no other team's date or answer was learned by accident (proposed) |
+| A-001 | Standing "dates and answers we need from other teams" item in the weekly sync | Nora | 2026-11-17 | On every weekly sync agenda from 2026-11-17; by the next retro, no other team's date or answer was learned by accident (proposed) |
 | A-002 | Find a named contact in legal for vendor reviews | Sam | 2026-11-20 | The team knows the name by 2026-11-20 (proposed) |
 | A-003 | Move SSO test cases to the first week of each sprint, starting with the next sprint | Leo | (check) | SSO cases run in week 1 of the next sprint; no SSO bug reaches staging that sprint (proposed) |
 
@@ -83,7 +83,7 @@ The next retro opens with A-001 to A-003. Nothing was sent to anyone. Want a sho
 
 ```markdown
 # Retro - Sprint 2026-11-02 to 2026-11-13
-Format: Start / Stop / Continue · 2026-11-16, 45 min · Maya, Leo, Priya, Sam
+Format: Start / Stop / Continue · 2026-11-16, 45 min · Nora, Leo, Priya, Sam
 
 ## Last retro's actions
 - None on file: this is the first retro in `retros/`.
@@ -103,7 +103,7 @@ Format: Start / Stop / Continue · 2026-11-16, 45 min · Maya, Leo, Priya, Sam
 ## Actions
 | ID | Action | Owner | Due | Check |
 |---|---|---|---|---|
-| A-001 | Add a standing "dates and answers we need from other teams" item to the weekly sync | Maya | 2026-11-17 | On every weekly sync agenda from 2026-11-17; by the next retro, no other team's date or answer was learned by accident (proposed) |
+| A-001 | Add a standing "dates and answers we need from other teams" item to the weekly sync | Nora | 2026-11-17 | On every weekly sync agenda from 2026-11-17; by the next retro, no other team's date or answer was learned by accident (proposed) |
 | A-002 | Find a named contact in legal for vendor reviews | Sam | 2026-11-20 | The team knows the name by 2026-11-20 (proposed) |
 | A-003 | Move SSO test cases to the first week of each sprint, starting with the next sprint | Leo | (check) | SSO cases run in week 1 of the next sprint; no SSO bug reaches staging that sprint (proposed) |
 

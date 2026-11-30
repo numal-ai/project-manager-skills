@@ -1,8 +1,8 @@
-# Email from Marco Diaz (Sales lead) to Maya Okafor - Thursday 2026-11-19, 18:40
+# Email from Marco Diaz (Sales lead) to Nora Larsen - Thursday 2026-11-19, 18:40
 
 **Subject:** December accounts
 
-Hi Maya,
+Hi Nora,
 
 Heard about the 10% plan for December 1. Two things for the accounts we promised December, Northfield Dental and Juniper Studio:
 

@@ -4,7 +4,7 @@
 
 ## 1. Build the RACI
 
-**Friday 20 Nov. Maya:** Build a RACI for the onboarding launch.
+**Friday 20 Nov. Nora:** Build a RACI for the onboarding launch.
 
 ---
 
@@ -29,7 +29,7 @@ Until you answer, these stay in the file as `(check)` cells and «(no A yet)» r
 
 ## 2. Ask who decides
 
-**Maya:** Who decides whether the new prices show on the pricing page at launch?
+**Nora:** Who decides whether the new prices show on the pricing page at launch?
 
 ---
 
@@ -51,7 +51,7 @@ To change it, start with Dana. A change would reopen D-003.
 
 ## RACI
 
-| Work | Maya Okafor | Leo Park | Priya Shah | Sam Lee | Elena Brooks | Dana Ruiz | Marco Diaz | Source |
+| Work | Nora Larsen | Leo Park | Priya Shah | Sam Lee | Elena Brooks | Dana Ruiz | Marco Diaz | Source |
 |---|---|---|---|---|---|---|---|---|
 | Scope and budget | R | — | — | — | A | — | — | PROJECT.md, meetings/2026-10-05-kickoff-notes.md |
 | Launch dates and rollout steps | R | C | C | — | A | — | I | PROJECT.md, D-001, D-002 |

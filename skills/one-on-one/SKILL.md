@@ -24,7 +24,7 @@ This skill keeps both.
 There is one file per person in `one-on-ones/<first-last>.md`, newest meeting on top:
 
 ```markdown
-# 1:1 - Sam Lee (Engineer) · with Maya Okafor
+# 1:1 - Sam Lee (Engineer) · with Nora Larsen
 
 ## Standing topics
 - Growth: wants to lead the next integration project (since 2026-09)
@@ -34,7 +34,7 @@ There is one file per person in `one-on-ones/<first-last>.md`, newest meeting on
 **My topics:** how the wait on legal is going; the on-call proposal
 **Notes:** <short, factual>
 **Agreed:**
-- [ ] Maya: ask finance about the conference budget by 2026-11-20
+- [ ] Nora: ask finance about the conference budget by 2026-11-20
 - [ ] Sam: propose an on-call rotation change at the next team sync
 **Follow up next time:** how the rotation proposal went
 

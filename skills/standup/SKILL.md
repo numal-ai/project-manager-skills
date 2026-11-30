@@ -45,14 +45,14 @@ Use any mix of these:
 # Standup - 2026-11-18 (Wed)
 
 ## Blocked (3)
-- **Sam** - vendor quote waiting on legal (A-029, 8 days). Unblock: Maya to ask legal lead for a date.
+- **Sam** - vendor quote waiting on legal (A-029, 8 days). Unblock: Nora to ask legal lead for a date.
 - **Priya** - needs final pricing copy for the support note. Unblock: Leo, today.
 - **Quiet:** "Billing price IDs" unchanged for 4 standups (DP-001). Ask Ana.
 
 ## Today
 - **Leo** - pricing page copy; review Priya's note.
 - **Priya** - support rollout note (A-031, due Thu).
-- **Maya** - legal follow-up; investor update draft.
+- **Nora** - legal follow-up; investor update draft.
 
 ## Done since last standup
 - Leo - landing page copy (A-027)

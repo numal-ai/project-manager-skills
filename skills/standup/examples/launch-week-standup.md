@@ -2,15 +2,15 @@
 
 **The setup.** The onboarding launch team posts async updates in Slack. Here is [Wednesday's thread](../../../demo/standup-2026-11-18.md). The folder holds Tuesday's [minutes](../../../demo/after/meetings/2026-11-17-weekly-sync.md) and [action list](../../../demo/after/ACTIONS.md). Slack isn't connected, so the PM pastes the thread.
 
-**Wednesday 18 Nov, 10:15. Maya:** Summarise today's standup thread.
+**Wednesday 18 Nov, 10:15. Nora:** Summarise today's standup thread.
 
 ---
 
 # Standup - 2026-11-18 (Wed)
 
 ## Blocked (2)
-- **Sam** - vendor quote still in legal since 3 Nov (15 days); pinged legal yesterday, no reply (A-003). Unblock: Maya to ask the legal lead for a review date (A-002, was due 17 Nov).
-- **Leo** - can't finish the pricing page copy until he knows whether new prices show at launch or after. Unblock: Maya, with the answer from finance (A-004).
+- **Sam** - vendor quote still in legal since 3 Nov (15 days); pinged legal yesterday, no reply (A-003). Unblock: Nora to ask the legal lead for a review date (A-002, was due 17 Nov).
+- **Leo** - can't finish the pricing page copy until he knows whether new prices show at launch or after. Unblock: Nora, with the answer from finance (A-004).
 
 ## Today
 - **Leo** - pricing page copy, as far as he can; SSO sign-up edge case from QA (not a blocker yet).

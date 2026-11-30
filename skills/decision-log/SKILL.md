@@ -21,8 +21,8 @@ The log lives in `DECISIONS.md` in the working folder. If it doesn't exist yet, 
 
 | ID | Date | Decision | Status | Decided by | Why | Revisit | Source |
 |---|---|---|---|---|---|---|---|
-| D-014 | 2026-11-17 | Launch the new onboarding to 10% of new sign-ups on 2026-12-01, everyone on 2026-12-15 | Accepted | Maya, Leo, Priya | Avoid overloading support in pricing week | 2026-12-08 | meetings/2026-11-17-weekly-sync.md |
-| D-015 | 2026-11-17 | Move the launch to January | Not accepted | Maya | Sales already promised December | — | meetings/2026-11-17-weekly-sync.md |
+| D-014 | 2026-11-17 | Launch the new onboarding to 10% of new sign-ups on 2026-12-01, everyone on 2026-12-15 | Accepted | Nora, Leo, Priya | Avoid overloading support in pricing week | 2026-12-08 | meetings/2026-11-17-weekly-sync.md |
+| D-015 | 2026-11-17 | Move the launch to January | Not accepted | Nora | Sales already promised December | — | meetings/2026-11-17-weekly-sync.md |
 ```
 
 - **Decision:** a full sentence a newcomer understands without the meeting. Name the thing, the choice and, if there is one, the date or number.
@@ -30,7 +30,7 @@ The log lives in `DECISIONS.md` in the working folder. If it doesn't exist yet, 
 - **Decided by:** the people who made the call, not everyone in the room.
 - **Why:** the reason given, kept short and close to the speaker's words. No quote marks needed in the table. If no reason was stated, leave it empty and list it under «Missing reasons» in the next review. Never invent a reason.
 - **Revisit:** a date, only if one was set or the decision is explicitly temporary («for this quarter», «until we see the numbers»).
-- **Source:** a path or link to where it was decided: minutes, thread, doc. For notes outside the folder, a short name and date («Maya's notes, 2026-11-20»). **Date** is the day it was decided, not the day it was logged.
+- **Source:** a path or link to where it was decided: minutes, thread, doc. For notes outside the folder, a short name and date («Nora's notes, 2026-11-20»). **Date** is the day it was decided, not the day it was logged.
 
 ## What the user may ask for
 

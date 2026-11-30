@@ -45,7 +45,7 @@ Last reviewed: 2026-11-17
 ## Dependencies
 | ID | Dependency | On whom | Needed by | Owner | Status | Source |
 |---|---|---|---|---|---|---|
-| DP-001 | Billing team ships the new price IDs | Billing (Ana) | 2026-11-27 | Maya | Open | ... |
+| DP-001 | Billing team ships the new price IDs | Billing (Ana) | 2026-11-27 | Nora | Open | ... |
 ```
 
 - **Risk:** something that may happen. Write it as cause → effect: «If X, then Y». «Support might struggle» is too vague to mitigate.

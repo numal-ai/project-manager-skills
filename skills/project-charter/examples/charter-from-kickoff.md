@@ -2,7 +2,7 @@
 
 **The setup.** The folder is empty: the project starts today. The PM attaches the [kickoff transcript](../../../demo/kickoff-notes-2026-10-05.md). The VP of Product, the PM, the engineering, support and sales leads were in the room.
 
-**Monday 5 Oct, evening. Maya:** Here's the transcript from today's kickoff. Write the project charter.
+**Monday 5 Oct, evening. Nora:** Here's the transcript from today's kickoff. Write the project charter.
 
 ---
 
@@ -45,7 +45,7 @@ Tell me if any of these is wrong and I'll fix it.
 >
 > If the rest looks right, a short reply is enough and I'll mark the charter agreed.
 >
-> Maya
+> Nora
 
 Send this to Elena as written?
 
@@ -78,7 +78,7 @@ More new customers send their first invoice in their first week after signing up
 | Launch | 2026-12-01 | Planned | D-002 |
 
 ## Who decides
-Sponsor: Elena Brooks (VP Product). Approves changes to scope and the launch date: Elena Brooks. Approves budget changes: not said (check). Runs the project: Maya Okafor.
+Sponsor: Elena Brooks (VP Product). Approves changes to scope and the launch date: Elena Brooks. Approves budget changes: not said (check). Runs the project: Nora Larsen.
 
 ## Budget frame
 No new hires; QA is paid from the contractor budget the team already has (D-003). How much is left in it: not named (check).

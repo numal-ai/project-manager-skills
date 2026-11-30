@@ -65,10 +65,10 @@ A good agenda is a list of outcomes, not topics. «Pricing» wastes 20 minutes. 
 
 | # | Outcome needed | Kind | Lead | Time | Prep | Why it's here |
 |---|---|---|---|---|---|---|
-| 1 | Decide whether the price change ships with onboarding or after it | Decide | Maya | 10 min | Finance answer (A-004) | Raised in last sync, no outcome |
+| 1 | Decide whether the price change ships with onboarding or after it | Decide | Nora | 10 min | Finance answer (A-004) | Raised in last sync, no outcome |
 | 2 | Unblock the vendor quote: legal review date | Unblock | Sam | 5 min | - | A-029 blocked on legal for 2 weeks |
 | 3 | Revisit D-009: weekly release train | Decide | Leo | 5 min | Release stats since October | Revisit date 2026-11-24 |
-| 4 | Launch metrics, week 1 | Inform | Priya | 5 min | Dashboard link | Requested by Maya |
+| 4 | Launch metrics, week 1 | Inform | Priya | 5 min | Dashboard link | Requested by Nora |
 
 **Async instead:** <item - who posts it, by when, and where if a channel is known>
 **Parking lot:** <items that can wait>

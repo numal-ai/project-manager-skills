@@ -30,7 +30,7 @@ The register lives in `LESSONS.md` in the working folder.
 - **Because:** what happened, in one or two short sentences, with numbers if there were any.
 - **Tags:** two to four, reusing the tags already in the register: the kind of project or area (launch, vendor, migration, hiring) and the part of the work (planning, risk, stakeholders, schedule, quality).
 - **Status:** `Active`, `Replaced by L-0xx`, or `Retired` (no longer true).
-- **Source:** a retro, minutes, a closeout report, an incident review, or a decision whose result is now known (`D-001`). For notes outside the folder, a short name and date, such as «Maya's launch review notes, 2026-12-18».
+- **Source:** a retro, minutes, a closeout report, an incident review, or a decision whose result is now known (`D-001`). For notes outside the folder, a short name and date, such as «Nora's launch review notes, 2026-12-18».
 
 The rows above show the format on a made-up project. Never copy them into a real register.
 

@@ -66,11 +66,11 @@ This skill prevents both. It starts each retro with what happened to the last re
 
 ```markdown
 # Retro - Sprint 12 (2026-11-02 to 2026-11-13)
-Format: Start / Stop / Continue · 2026-11-16, 60 min · Maya, Leo, Priya, Sam, Ana, Dev, Kim
+Format: Start / Stop / Continue · 2026-11-16, 60 min · Nora, Leo, Priya, Sam, Ana, Dev, Kim
 
 ## Last retro's actions
 - [x] Pair on reviews for big PRs (Leo) - done, helped
-- [ ] Freeze scope 2 days before demo (Maya) - not done; carried over
+- [ ] Freeze scope 2 days before demo (Nora) - not done; carried over
 
 ## What happened
 - Launch moved from 1 Dec to a staged launch (D-014)
@@ -83,7 +83,7 @@ Format: Start / Stop / Continue · 2026-11-16, 60 min · Maya, Leo, Priya, Sam, 
 ## Actions
 | ID | Action | Owner | Due | Check |
 |---|---|---|---|---|
-| A-040 | Add a "needs legal?" check to the project kickoff agenda | Maya | 2026-11-27 | Next 2 kickoffs include it |
+| A-040 | Add a "needs legal?" check to the project kickoff agenda | Nora | 2026-11-27 | Next 2 kickoffs include it |
 | A-041 | Scope freeze 2 days before demo - try for one sprint | Leo | 2026-11-27 | Retro on 2026-11-27 reviews it |
 
 ## Decisions

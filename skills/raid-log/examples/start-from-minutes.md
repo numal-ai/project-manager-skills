@@ -2,7 +2,7 @@
 
 **The setup.** Tuesday's weekly sync for a new onboarding launch left [minutes](../../meeting-minutes/examples/weekly-sync.md), a [decision log](../../../demo/after/DECISIONS.md) and an [action list](../../../demo/after/ACTIONS.md) in the folder. The [transcript](../../../demo/weekly-sync-transcript.md) is there too. There is no RAID log yet.
 
-**Tuesday 17 Nov, evening. Maya:** Start a RAID log for the onboarding launch from today's weekly sync.
+**Tuesday 17 Nov, evening. Nora:** Start a RAID log for the onboarding launch from today's weekly sync.
 
 ---
 
@@ -48,13 +48,13 @@ Last reviewed: 2026-11-17
 ## Issues
 | ID | Issue | Impact | Owner | Next step | Status | Raised | Source |
 |---|---|---|---|---|---|---|---|
-| I-001 | Vendor quote stuck in legal review since 2026-11-03 | Med (check) | Sam | Maya asks the legal lead for a review date on 2026-11-17 (A-002); Sam keeps 2026-11-25 as the date (A-003) | Open | 2026-11-17 | meetings/2026-11-17-weekly-sync.md |
+| I-001 | Vendor quote stuck in legal review since 2026-11-03 | Med (check) | Sam | Nora asks the legal lead for a review date on 2026-11-17 (A-002); Sam keeps 2026-11-25 as the date (A-003) | Open | 2026-11-17 | meetings/2026-11-17-weekly-sync.md |
 
 ## Dependencies
 | ID | Dependency | On whom | Needed by | Owner | Status | Source |
 |---|---|---|---|---|---|---|
-| DP-001 | Billing ships the new price IDs; without them the 2026-12-01 launch is at risk | Billing (Ana) | 2026-11-27 | Maya | Open | meetings/2026-11-17-weekly-sync.md |
-| DP-002 | Finance says whether the new prices show on the pricing page at launch or after; Leo can't finish the pricing-page copy without it | Finance | 2026-11-24 (check) | Maya | Open | meetings/2026-11-17-weekly-sync.md |
+| DP-001 | Billing ships the new price IDs; without them the 2026-12-01 launch is at risk | Billing (Ana) | 2026-11-27 | Nora | Open | meetings/2026-11-17-weekly-sync.md |
+| DP-002 | Finance says whether the new prices show on the pricing page at launch or after; Leo can't finish the pricing-page copy without it | Finance | 2026-11-24 (check) | Nora | Open | meetings/2026-11-17-weekly-sync.md |
 ```
 
 ---

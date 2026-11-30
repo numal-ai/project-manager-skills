@@ -4,7 +4,7 @@
 
 ## 1. Log a decision
 
-**Friday 20 Nov. Maya:** Log the pricing-page decision from my notes.
+**Friday 20 Nov. Nora:** Log the pricing-page decision from my notes.
 
 ---
 
@@ -20,7 +20,7 @@ One link to keep in mind: D-003 waits on D-001's 100% date. If the 2026-12-08 re
 
 ## 2. Ask why
 
-**Maya:** Why did we pick a staged launch?
+**Nora:** Why did we pick a staged launch?
 
 ---
 
@@ -38,7 +38,7 @@ Since then, D-003 (19 Nov) keeps the new prices off the pricing page until onboa
 
 ## 3. Ask what's due
 
-**Maya:** Which decisions are due for a revisit?
+**Nora:** Which decisions are due for a revisit?
 
 ---
 
@@ -57,9 +57,9 @@ One more thing: D-003 has no follow-up on the action list. Nobody is down for fi
 
 | ID | Date | Decision | Status | Decided by | Why | Revisit | Source |
 |---|---|---|---|---|---|---|---|
-| D-001 | 2026-11-17 | Launch the new onboarding to 10% of new sign-ups on 2026-12-01 and to everyone on 2026-12-15 | Accepted | Maya, Leo, Priya | Avoid both waves of support tickets in pricing week | 2026-12-08 | meetings/2026-11-17-weekly-sync.md |
-| D-002 | 2026-11-17 | Move the whole launch to January | Not accepted | Maya | Sales already promised December to two accounts | — | meetings/2026-11-17-weekly-sync.md |
-| D-003 | 2026-11-19 | Put the new prices on the pricing page only after the new onboarding reaches 100% of new sign-ups, so not before 2026-12-15 | Accepted | Maya, Dana Ruiz (finance lead) | One change at a time for support | — | Maya's notes, 2026-11-20 |
+| D-001 | 2026-11-17 | Launch the new onboarding to 10% of new sign-ups on 2026-12-01 and to everyone on 2026-12-15 | Accepted | Nora, Leo, Priya | Avoid both waves of support tickets in pricing week | 2026-12-08 | meetings/2026-11-17-weekly-sync.md |
+| D-002 | 2026-11-17 | Move the whole launch to January | Not accepted | Nora | Sales already promised December to two accounts | — | meetings/2026-11-17-weekly-sync.md |
+| D-003 | 2026-11-19 | Put the new prices on the pricing page only after the new onboarding reaches 100% of new sign-ups, so not before 2026-12-15 | Accepted | Nora, Dana Ruiz (finance lead) | One change at a time for support | — | Nora's notes, 2026-11-20 |
 ```
 
 ---

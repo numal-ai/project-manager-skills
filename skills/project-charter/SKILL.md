@@ -39,7 +39,7 @@ New customers send their first invoice within a week of signing up.
 | Code complete | 2026-11-13 | Planned | meetings/2026-10-05-kickoff.md |
 
 ## Who decides
-Sponsor: Elena Brooks. Approves changes to scope, dates and budget: Elena Brooks. Runs the project: Maya Okafor.
+Sponsor: Elena Brooks. Approves changes to scope, dates and budget: Elena Brooks. Runs the project: Nora Larsen.
 
 ## Budget frame
 Not named at kickoff (check).

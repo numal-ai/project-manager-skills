@@ -1,8 +1,8 @@
 # Example: a morning brief in launch week
 
-**The setup.** Maya Okafor is the PM of a new onboarding launch. Tuesday's weekly sync left [minutes](../../../demo/after/meetings/2026-11-17-weekly-sync.md), a [decision log](../../../demo/after/DECISIONS.md) and an [action list](../../../demo/after/ACTIONS.md) in her folder. Her calendar is connected: [Wednesday's meetings](../../../demo/calendar-2026-11-18.md). Nothing else is connected.
+**The setup.** Nora Larsen is the PM of a new onboarding launch. Tuesday's weekly sync left [minutes](../../../demo/after/meetings/2026-11-17-weekly-sync.md), a [decision log](../../../demo/after/DECISIONS.md) and an [action list](../../../demo/after/ACTIONS.md) in her folder. Her calendar is connected: [Wednesday's meetings](../../../demo/calendar-2026-11-18.md). Nothing else is connected.
 
-**Wednesday 18 Nov, 08:30. Maya:** Brief me.
+**Wednesday 18 Nov, 08:30. Nora:** Brief me.
 
 ---
 
@@ -32,8 +32,8 @@ Want a draft of the note to the legal lead for A-002?
 **What to notice**
 
 - Six open actions became three lines. Everything else waits, and the brief says what it didn't check.
-- Maya's overdue A-002 is what blocks Sam, so it appears once, under Unblock, not twice.
-- Each meeting line says what Maya needs to walk out with.
+- Nora's overdue A-002 is what blocks Sam, so it appears once, under Unblock, not twice.
+- Each meeting line says what Nora needs to walk out with.
 - Nothing was written anywhere. The brief only reads, and offers the next step.
 
 Next in the demo project: [the standup summary](../../standup/examples/launch-week-standup.md) a couple of hours later.
